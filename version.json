@@ -1,0 +1,14 @@
+{
+  "min_version": "0.8.7",
+  "android": {
+    "min_version": "0.8.7",
+    "store_url": "https://play.google.com/store/apps/details?id=tw.littlehandsplay.app"
+  },
+  "ios": {
+    "min_version": "0.8.7"
+  },
+  "message": {
+    "zh-Hant": "這個版本修好了一些問題，請更新後再繼續玩。",
+    "en": "This update fixes some problems. Please update to keep playing."
+  }
+}
